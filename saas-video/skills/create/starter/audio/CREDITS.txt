@@ -1,0 +1,15 @@
+Sounds used in the launch video. Effects are from Mixkit under its free licence. The music is original (score/score.py), played with GarageBand/Logic recorded instruments, which Apple allows in your own music.
+`swoosh-quick.mp3` | Mixkit SFX Free License | Fast small sweep transition · https://assets.mixkit.co/active_storage/sfx/166/166-preview.mp3 
+`transition-snap.mp3` | Mixkit SFX Free License | Fast transitions swoosh · https://assets.mixkit.co/active_storage/sfx/3115/3115-preview.mp3 
+`whoosh-fast.mp3` | Mixkit SFX Free License | Fast whoosh transition · https://assets.mixkit.co/active_storage/sfx/1490/1490-preview.mp3 
+`bass-hit-short.mp3` | Short bass hit | https://assets.mixkit.co/active_storage/sfx/2299/2299-preview.mp3 
+`heartbeat-single.mp3` | Human single heart beat | https://assets.mixkit.co/active_storage/sfx/490/490-preview.mp3 
+`impact-deep-whoosh.mp3` | Cinematic whoosh deep impact | https://assets.mixkit.co/active_storage/sfx/1143/1143-preview.mp3 
+`shimmer-sparkle-sweep.mp3` | Sweeping sparkle presentation intro | https://assets.mixkit.co/active_storage/sfx/2633/2633-preview.mp3 
+`sweep-fast-small.mp3` | Fast small sweep transition | https://assets.mixkit.co/active_storage/sfx/166/166-preview.mp3 
+`water-bubble.mp3` | Water bubble | https://assets.mixkit.co/active_storage/sfx/1317/1317-preview.mp3 
+`paper-slide.mp3` | Paper slide | https://assets.mixkit.co/active_storage/sfx/1530/1530-preview.mp3 
+`marker-pen-line.mp3` | Pen marker line | https://assets.mixkit.co/active_storage/sfx/2998/2998-preview.mp3 
+`air-woosh-quick.mp3` | Quick air woosh | https://assets.mixkit.co/active_storage/sfx/2605/2605-preview.mp3 
+`switch-click-quick.mp3` | Quick switch click | https://assets.mixkit.co/active_storage/sfx/2582/2582-preview.mp3 
+`switch-tap.mp3` | On or off light switch tap | https://assets.mixkit.co/active_storage/sfx/2585/2585-preview.mp3 

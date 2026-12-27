@@ -1,0 +1,7 @@
+{
+  "name": "saas-video",
+  "owner": { "name": "Mohit Kumar", "url": "https://github.com/Mohitkuma0711" },
+  "plugins": [
+    { "name": "saas-video", "source": "./saas-video", "description": "Make a 60-second launch video for any SaaS product: animated scenes, an expressive AI voiceover and an original score." }
+  ]
+}

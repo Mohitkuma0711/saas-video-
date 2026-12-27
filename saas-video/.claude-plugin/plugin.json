@@ -1,0 +1,8 @@
+{
+  "name": "saas-video",
+  "version": "1.0.0",
+  "description": "Make a 60-second launch video for any SaaS product: animated scenes, an expressive AI voiceover and an original score.",
+  "author": { "name": "Mohit Kumar", "url": "https://github.com/Mohitkuma0711" },
+  "repository": "https://github.com/Mohitkuma0711/saas-video-",
+  "keywords": ["saas", "video", "launch", "trailer", "motion-graphics"]
+}
